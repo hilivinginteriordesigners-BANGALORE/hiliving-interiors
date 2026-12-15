@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const WEB3FORMS_ACCESS_KEY = "269be4bd-9d49-4bb5-95e6-be7a63edc960";
+const WEB3FORMS_ACCESS_KEY = "f12838c9-ce27-46f6-91a9-27dce0387890";
 
 const INITIAL_FORM_DATA = {
   name: "",
